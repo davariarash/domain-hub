@@ -1,0 +1,24 @@
+0- suppose we have ncode.ir as our main website in a Linux cpanel
+1- set DNS for domains which are meant to park
+2- park domains to the root using Cpanel domain tools
+3- put the code bellow in main website index.php in it's <?php block:
+
+// added by me - starts //
+$host = $_SERVER['HTTP_HOST'];
+
+// List of parked domains pointing to the hub
+$parkedDomains = [
+    'abshenasi.ir',
+    'adavari.ir',
+    'allforher.ir'
+];
+
+if (in_array($host, $parkedDomains)) {
+    // Load hub app from domains folder
+    include __DIR__ . '/domains/index.php';
+    exit;
+}
+// added by me - ends //
+
+4- make /domains in root
+5- put index.php and config.json in ncode.ir/domains

@@ -1,0 +1,25 @@
+{
+  "domains": [
+    {
+      "name": "abshenasi.ir",
+      "title": "Abshenasi Domain",
+      "description": "Premium domain for psychology-related services",
+      "price": "500$",
+      "contact": "contact@abshenasi.ir"
+    },
+    {
+      "name": "adavari.ir",
+      "title": "Adavari Domain",
+      "description": "Professional brand domain",
+      "price": "400$",
+      "contact": "contact@adavari.ir"
+    },
+    {
+      "name": "allforher.ir",
+      "title": "AllForHer Domain",
+      "description": "Domain for lifestyle & fashion services",
+      "price": "450$",
+      "contact": "contact@allforher.ir"
+    }
+  ]
+}
