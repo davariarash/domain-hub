@@ -1,0 +1,29 @@
+# Personal
+README-private.md
+README-ME.TXT
+
+# === OS Files ===
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# === IDE / Editor Files ===
+.idea/
+.vscode/
+
+# === PHP / Project Files ===
+*.log          # PHP log files
+tmp/            # temporary folders
+cache/          # cache folders
+vendor/         # Composer dependencies (if used)
+
+# === Uploads / Local Data ===
+uploads/        # if you add uploaded files later
+config.local.php  # local config not for Git
+
+# === Optional / Other ===
+*.bak           # backup files
+*.swp           # Vim swap files
