@@ -43,44 +43,6 @@ public_html/
 
 > You do **not** need to edit `.htaccess` for this setup.
 
----
-
-## ⚙️ Configuration – `domains/config.json`
-
-Example structure (extend as needed):
-
-```json
-{
-  "domains": [
-    {
-      "name": "parkeddomain1.com",
-      "description": "A premium lifestyle domain for women-focused products.",
-      "price": "$499",
-      "contact": "info@yourdomain.com"
-    },
-    {
-      "name": "parkeddomain2.com",
-      "description": "Professional personal brand domain.",
-      "price": "$399",
-      "contact": "info@yourdomain.com"
-    },
-    {
-      "name": "maindomain.com",
-      "description": "Main website domain (hub accessible at /domains).",
-      "price": "",
-      "contact": "info@maindomain.com",
-      "hub": true
-    }
-  ]
-}
-```
-
-- Add/modify entries in the `"domains"` array.
-- Fields supported by the starter UI: `name`, `description`, `price`, `contact` (all optional except `name`).
-- The `"hub": true` flag is optional—useful for documentation; routing doesn’t rely on it.
-
----
-
 ## 🔌 Root router (required)
 
 Place this at the **very top** of `public_html/index.php` so parked domains never boot main site (e.g. WordPress) first.
